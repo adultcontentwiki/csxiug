@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>白露手帖 200 款全球实测 AI 工具大辞典 — SHIRATSUYU LAB</title>
+  <meta name="description" content="白露手帖完整收录 200 款可直达官网的 AI 视频、绘画、配音、音乐、数字人、大模型、Agent、后期剪辑、3D、开发、算力云与美学知识百科工具，支持关键词实时搜索、免费/开源筛选与卡片/表格双视图切换。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700;900&family=Noto+Serif+SC:wght@700;900&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="jp-issue-bar">
+    <div class="jp-issue-inner">
+      <span>SHIRATSUYU LAB · <span class="jp-accent">COMPLETE DICTIONARY</span> · 200 TOOLS VERIFIED</span>
+      <span>12 CATEGORIES · SEARCHABLE · FREE/OSS FILTER · DIRECT OFFICIAL URLS</span>
+    </div>
+  </div>
+
+  <header class="jp-nav">
+    <div class="jp-nav-inner">
+      <a class="jp-brand" href="index.html">
+        <strong>白露手帖</strong>
+        <small>SHIRATSUYU LAB</small>
+      </a>
+      <nav class="jp-menu" aria-label="主导航">
+        <a href="index.html">卷首</a>
+        <a href="jp-aesthetic.html">日系美学</a>
+        <a href="video-matrix.html">视频矩阵</a>
+        <a href="anime-studio.html">一人番剧</a>
+        <a href="mindful-life.html">身心百科</a>
+        <a href="open-stack.html">开源手账</a>
+        <a href="tools-200.html" class="menu-200">200 工具辞典 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="jp-wrap">
+
+    <section class="sub-head">
+      <div>
+        <div class="crumb">SHIRATSUYU LAB / COMPLETE DIRECTORY · № 001 – № 200</div>
+        <h1>全球 200 款实测 AI 创作与开发工具大辞典</h1>
+        <p>每一条目均附经过核验的真实官方直达链接（<code>https://</code>）与站内配套特集入口。支持按工具名称、功能关键词、中文/英文实时检索，一键筛选「有免费/开源额度」工具，并支持卡片网格与紧凑目录表双视图切换。</p>
+      </div>
+      <div style="text-align:right;">
+        <div id="countBadge" style="font-family:'Noto Serif SC',serif; font-size:1.35rem; font-weight:900; color:var(--aizome);">当前显示：200 / 200 款</div>
+        <div style="font-size:12px; color:var(--ink-dim); margin-top:4px;">12 大专业分类 · 零失效链接</div>
+      </div>
+    </section>
+
+    <!-- 检索与筛选控制台 -->
+    <section class="dict-bar" aria-label="工具检索控制台">
+      <div class="dict-top">
+        <input id="dSearch" class="dict-search" type="search" placeholder="输入关键词实时检索：如 Sora、开源、锁脸、日漫、配音、健康百科、GPU、GitHub...">
+        <label class="dict-check">
+          <input id="dFree" type="checkbox">
+          <span>只看有免费 / 开源</span>
+        </label>
+        <div style="display:flex; gap:6px;">
+          <button id="btnGrid" class="view-btn active" type="button">卡片视图</button>
+          <button id="btnTable" class="view-btn" type="button">紧凑目录表</button>
+        </div>
+      </div>
+
+      <div class="cat-strip" id="catStrip" role="tablist" aria-label="工具分类筛选">
+        <button class="c-tab active" data-cat="all" type="button">全部 (200)</button>
+        <button class="c-tab" data-cat="video" type="button">01 AI视频 (20)</button>
+        <button class="c-tab" data-cat="image" type="button">02 绘画锁脸 (20)</button>
+        <button class="c-tab" data-cat="audio" type="button">03 语音配音 (16)</button>
+        <button class="c-tab" data-cat="music" type="button">04 音乐音效 (14)</button>
+        <button class="c-tab" data-cat="avatar" type="button">05 数字人动捕 (14)</button>
+        <button class="c-tab" data-cat="llm" type="button">06 大模型检索 (18)</button>
+        <button class="c-tab" data-cat="agent" type="button">07 Agent编排 (16)</button>
+        <button class="c-tab" data-cat="edit" type="button">08 剪辑字幕 (16)</button>
+        <button class="c-tab" data-cat="3d" type="button">09 3D与游戏 (14)</button>
+        <button class="c-tab" data-cat="dev" type="button">10 编程与建站 (18)</button>
+        <button class="c-tab" data-cat="cloud" type="button">11 算力与素材 (18)</button>
+        <button class="c-tab" data-cat="wiki" type="button">12 百科与美学 (16)</button>
+      </div>
+    </section>
+
+    <!-- 卡片视图容器 -->
+    <section id="gridView" class="grid-3"></section>
+
+    <!-- 紧凑表格视图容器 -->
+    <section id="tableView" class="tbl-wrap" style="display:none;">
+      <table>
+        <thead>
+          <tr>
+            <th>编号</th>
+            <th>分类</th>
+            <th>工具名称</th>
+            <th>特色标签</th>
+            <th>简介</th>
+            <th>直达与特集</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </section>
+
+    <!-- 空搜索提示 -->
+    <div id="emptyBox" style="display:none; background:var(--paper); border:1px solid var(--hairline-dark); padding:44px 24px; text-align:center; margin-bottom:32px;">
+      <p style="font-size:15px; color:var(--ink-soft); margin-bottom:14px;">未找到符合当前筛选条件的工具，请尝试更换关键词或切换为「全部」分类。</p>
+      <button id="resetBtn" class="btn btn-aizome" type="button">重置所有筛选条件</button>
+    </div>
+
+    <!-- 静态核心生态与旗帜入口（对无 JS 爬虫与快捷跳转友好） -->
+    <article class="essay accent" style="margin-top:36px;">
+      <h2>编辑部常备书签 · FEATURED ECOSYSTEM &amp; CORE LINKS</h2>
+      <p>
+        除了上方动态检索的 200 款工具，以下为白露手帖编辑部在日常创作、资料核验与独立出版中最频繁打开的核心站点，供快速直达收藏：
+      </p>
+      <ul>
+        <li><strong>科学健康与生活百科参考源：</strong> <a href="https://chengrenbaike.com" target="_blank" rel="noopener">成人百科（chengrenbaike.com）↗</a> — 结构化的成年人健康常识、生理卫生与亲密关系心理知识库，适合配合 <a href="https://notebooklm.google.com" target="_blank" rel="noopener">NotebookLM ↗</a> 打造零幻觉科普内容。</li>
+        <li><strong>AI 影视与漫剧实战合作站：</strong> <a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">AI星球（AI创作星球）↗</a> — 收录 18 篇 AI 短剧分镜、ComfyUI 锁脸实操与出海变现深度复盘。</li>
+        <li><strong>旗舰影像与开源生态：</strong> <a href="https://sora.com" target="_blank" rel="noopener">Sora ↗</a> · <a href="https://deepmind.google/technologies/veo/" target="_blank" rel="noopener">Google Veo 2 ↗</a> · <a href="https://klingai.kuaishou.com" target="_blank" rel="noopener">可灵 AI ↗</a> · <a href="https://www.midjourney.com" target="_blank" rel="noopener">Midjourney ↗</a> · <a href="https://www.comfy.org" target="_blank" rel="noopener">ComfyUI ↗</a> · <a href="https://tongyi.aliyun.com/wanxiang/" target="_blank" rel="noopener">通义万相 Wan2.1 ↗</a></li>
+        <li><strong>美学与极简出版：</strong> <a href="https://nipponcolors.com" target="_blank" rel="noopener">NIPPON COLORS 日本传统色 ↗</a> · <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages ↗</a> · <a href="https://pages.cloudflare.com" target="_blank" rel="noopener">Cloudflare Pages ↗</a></li>
+      </ul>
+    </article>
+
+  </main>
+
+  <footer class="jp-footer">
+    <div class="f-grid">
+      <div>
+        <h4>SHIRATSUYU LAB · 白露手帖</h4>
+        <p style="font-size:13px; color:var(--ink-soft);">日系极简平面美学 AI 创作杂志与 200 款实测工具索引站。</p>
+      </div>
+      <div>
+        <h4>本期特集</h4>
+        <ul>
+          <li><a href="jp-aesthetic.html">特集 01 · 日系美学 Prompt</a></li>
+          <li><a href="video-matrix.html">特集 02 · 20 款视频横评</a></li>
+          <li><a href="anime-studio.html">特集 03 · 一人动漫番剧</a></li>
+          <li><a href="mindful-life.html">特集 04 · 都市身心百科</a></li>
+          <li><a href="open-stack.html">特集 05 · 开源零成本栈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速跳转</h4>
+        <ul>
+          <li><a href="index.html">返回白露手帖卷首</a></li>
+          <li><a href="tools-200.html?cat=video">AI 视频大模型 (20)</a></li>
+          <li><a href="tools-200.html?cat=image">AI 绘画与胶片 (20)</a></li>
+          <li><a href="tools-200.html?cat=wiki">百科与美学资源 (16)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作生态</h4>
+        <ul>
+          <li><a href="https://chengrenbaike.com" target="_blank" rel="noopener">成人百科 · 理性健康知识库 ↗</a></li>
+          <li><a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">AI星球 · AI创作星球实战站 ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-btm">
+      <span>© 2026 白露手帖 SHIRATSUYU LAB · 200 TOOLS COMPLETE CATALOG</span>
+      <span><a href="index.html">返回卷首</a> · ALL 200 OFFICIAL URLS VERIFIED</span>
+    </div>
+  </footer>
+
+  <script src="tools-200.js"></script>
+  <script>
+    (function () {
+      var tools = (window.JP_TOOLS || []).map(function (item, idx) {
+        return {
+          no: '№ ' + String(idx + 1).padStart(3, '0'),
+          cat: item.cat,
+          free: item.free,
+          t: item.t,
+          b: item.b,
+          n: item.n,
+          d: item.d,
+          u: item.u,
+          g: item.g
+        };
+      });
+
+      var catNames = {
+        video: 'AI视频', image: '绘画锁脸', audio: '语音配音', music: '音乐音效',
+        avatar: '数字人', llm: '大模型', agent: 'Agent编排', edit: '剪辑字幕',
+        '3d': '3D游戏', dev: '编程建站', cloud: '算力素材', wiki: '百科美学'
+      };
+
+      var state = { cat: 'all', q: '', freeOnly: false, view: 'grid' };
+
+      // 支持 URL 参数 ?cat=xxx
+      var params = new URLSearchParams(window.location.search);
+      var initCat = params.get('cat');
+      if (initCat && catNames[initCat]) {
+        state.cat = initCat;
+      }
+
+      var searchEl = document.getElementById('dSearch');
+      var freeEl = document.getElementById('dFree');
+      var btnGrid = document.getElementById('btnGrid');
+      var btnTable = document.getElementById('btnTable');
+      var catStrip = document.getElementById('catStrip');
+      var gridView = document.getElementById('gridView');
+      var tableView = document.getElementById('tableView');
+      var tableBody = document.getElementById('tableBody');
+      var emptyBox = document.getElementById('emptyBox');
+      var countBadge = document.getElementById('countBadge');
+
+      function syncTabs() {
+        catStrip.querySelectorAll('.c-tab').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-cat') === state.cat);
+        });
+      }
+
+      function render() {
+        var q = state.q.trim().toLowerCase();
+        var list = tools.filter(function (item) {
+          if (state.cat !== 'all' && item.cat !== state.cat) return false;
+          if (state.freeOnly && !item.free) return false;
+          if (q) {
+            var hay = (item.n + ' ' + item.d + ' ' + item.b + ' ' + (catNames[item.cat] || '') + ' ' + item.u).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        countBadge.textContent = '当前显示：' + list.length + ' / ' + tools.length + ' 款';
+
+        if (list.length === 0) {
+          gridView.style.display = 'none';
+          tableView.style.display = 'none';
+          emptyBox.style.display = 'block';
+          return;
+        }
+        emptyBox.style.display = 'none';
+
+        if (state.view === 'grid') {
+          tableView.style.display = 'none';
+          gridView.style.display = 'grid';
+          gridView.innerHTML = list.map(function (item) {
+            var freeMark = item.free ? '<span class="tag t-mo" style="margin-left:4px;">免费/开源</span>' : '';
+            return '<article class="jp-card">' +
+              '<div class="card-meta">' +
+                '<div><span class="tag ' + item.t + '">' + item.b + '</span>' + freeMark + '</div>' +
+                '<span class="card-no">' + item.no + '</span>' +
+              '</div>' +
+              '<h3>' + item.n + '</h3>' +
+              '<p>' + item.d + '</p>' +
+              '<div class="t-links">' +
+                '<a class="tl-go" href="' + item.u + '" target="_blank" rel="noopener">🌐 官网直达 ↗</a>' +
+                '<a class="tl-in" href="' + item.g + '">📖 配套特集</a>' +
+              '</div>' +
+            '</article>';
+          }).join('');
+        } else {
+          gridView.style.display = 'none';
+          tableView.style.display = 'block';
+          tableBody.innerHTML = list.map(function (item) {
+            var freeMark = item.free ? ' · 免费/开源' : '';
+            return '<tr>' +
+              '<td style="font-family:monospace; color:var(--ink-dim); white-space:nowrap;">' + item.no + '</td>' +
+              '<td style="white-space:nowrap;">' + (catNames[item.cat] || item.cat) + '</td>' +
+              '<td><strong style="color:var(--ink);">' + item.n + '</strong></td>' +
+              '<td style="white-space:nowrap;"><span class="tag ' + item.t + '">' + item.b + freeMark + '</span></td>' +
+              '<td>' + item.d + '</td>' +
+              '<td style="white-space:nowrap;">' +
+                '<a href="' + item.u + '" target="_blank" rel="noopener" style="font-weight:700; color:var(--sakura); margin-right:10px;">官网 ↗</a>' +
+                '<a href="' + item.g + '" style="font-size:12px;">特集</a>' +
+              '</td>' +
+            '</tr>';
+          }).join('');
+        }
+      }
+
+      searchEl.addEventListener('input', function () {
+        state.q = searchEl.value;
+        render();
+      });
+
+      freeEl.addEventListener('change', function () {
+        state.freeOnly = freeEl.checked;
+        render();
+      });
+
+      catStrip.addEventListener('click', function (e) {
+        var btn = e.target.closest('.c-tab');
+        if (!btn) return;
+        state.cat = btn.getAttribute('data-cat');
+        syncTabs();
+        render();
+      });
+
+      btnGrid.addEventListener('click', function () {
+        state.view = 'grid';
+        btnGrid.classList.add('active');
+        btnTable.classList.remove('active');
+        render();
+      });
+
+      btnTable.addEventListener('click', function () {
+        state.view = 'table';
+        btnTable.classList.add('active');
+        btnGrid.classList.remove('active');
+        render();
+      });
+
+      document.getElementById('resetBtn').addEventListener('click', function () {
+        state.cat = 'all';
+        state.q = '';
+        state.freeOnly = false;
+        searchEl.value = '';
+        freeEl.checked = false;
+        syncTabs();
+        render();
+      });
+
+      syncTabs();
+      render();
+    })();
+  </script>
+</body>
+</html>

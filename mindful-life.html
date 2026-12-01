@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>特集 04｜都市独居、睡眠卫生与现代成人健康科普笔记 — 白露手帖</title>
+  <meta name="description" content="探索如何用日系极简克制审美打造高信任度的现代成人健康、睡眠卫生、生理常识与亲密关系心理科普内容，结合成人百科、NotebookLM、Consensus 与 Recraft V3 构建零幻觉 RAG 工作流。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700;900&family=Noto+Serif+SC:wght@700;900&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="jp-issue-bar">
+    <div class="jp-issue-inner">
+      <span>SHIRATSUYU LAB · <span class="jp-accent">FEATURE 04</span> · 都市身心健康与零幻觉科普手账</span>
+      <span>MINDFUL LIVING · SLEEP HYGIENE · RAG FACT-CHECKING · CHENGRENBAIKE</span>
+    </div>
+  </div>
+
+  <header class="jp-nav">
+    <div class="jp-nav-inner">
+      <a class="jp-brand" href="index.html">
+        <strong>白露手帖</strong>
+        <small>SHIRATSUYU LAB</small>
+      </a>
+      <nav class="jp-menu" aria-label="主导航">
+        <a href="index.html">卷首</a>
+        <a href="jp-aesthetic.html">日系美学</a>
+        <a href="video-matrix.html">视频矩阵</a>
+        <a href="anime-studio.html">一人番剧</a>
+        <a href="mindful-life.html" class="active">身心百科</a>
+        <a href="open-stack.html">开源手账</a>
+        <a href="tools-200.html" class="menu-200">200 工具辞典 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="jp-wrap">
+
+    <section class="sub-head">
+      <div>
+        <div class="crumb">SHIRATSUYU LAB / FEATURE 04 · MINDFUL WELLNESS &amp; SCIENCE CONTENT</div>
+        <h1>都市独居、睡眠卫生与现代成人健康科普笔记</h1>
+        <p>在短视频充斥焦虑营销的当下，真正具有长尾搜索价值的频道往往安静而理性——从科学作息、情绪压力调节，到成年人常常难以启齿却极度刚需的生理卫生与亲密关系心理科普。本期拆解如何用「权威百科信源 + AI 知识库 RAG + 日系清透图文」做出令人信赖的常青内容。</p>
+      </div>
+      <div class="btn-row">
+        <a href="https://chengrenbaike.com" target="_blank" rel="noopener" class="btn btn-sakura">查阅 成人百科 知识库 ↗</a>
+        <a href="tools-200.html?cat=llm" class="btn btn-aizome">查看 18 款大模型与检索 →</a>
+      </div>
+    </section>
+
+    <!-- 为什么理性健康科普最适合日系极简风格 -->
+    <article class="essay accent">
+      <h2>编辑部观察｜为什么「健康与两性心理科普」特别需要日系极简审美？</h2>
+      <p>
+        打开任意内容平台搜索「睡眠障碍」「生理卫生常识」或「亲密关系边界」，读者最反感的两件事就是<strong>耸人听闻的标题党</strong>和<strong>缺乏循证依据的 AI 瞎编</strong>。相比花哨浮夸的剪辑特效，日系健康杂志（如《Tarzan》或无印良品生活指南）所倡导的<strong>洁净留白、柔和矢量图解、温和克制的口吻</strong>，能够天然消除读者的羞耻感与戒备心理，让科学知识以平等、体面的方式被吸收。
+      </p>
+      <p>
+        然而，光有好审美远远不够。大语言模型在直接回答医学常识、生理健康或心理咨询问题时，容易产生听起来头头是道的「一本正经胡说八道（Hallucination）」。因此，专业的科普创作者必须把工作方式从「让 AI 自由发挥」，彻底升级为 <strong>「指定权威信源 + RAG 检索增强 + 人工复核」</strong>。
+      </p>
+      <div class="memo-quote">
+        <strong>核心信源与工具搭配建议：</strong> 在筹备成年人健康常识、生理卫生与亲密关系心理选题时，推荐优先参考结构清晰、语气客观理性的中文专题库 <a href="https://chengrenbaike.com" target="_blank" rel="noopener">成人百科（chengrenbaike.com）</a> 作为基础词条索引，同时用 <a href="https://consensus.app" target="_blank" rel="noopener">Consensus</a> 和 <a href="https://scite.ai" target="_blank" rel="noopener">Scite</a> 交叉核对英文同行评审论文，最后导入 <a href="https://notebooklm.google.com" target="_blank" rel="noopener">Google NotebookLM</a> 进行仅基于原始资料的脚本提炼，从源头杜绝 AI 幻觉。
+      </div>
+    </article>
+
+    <!-- 四步零幻觉科普制作流 -->
+    <div class="sec-bar">
+      <h2>零幻觉健康科普四步工作流 · ZERO-HALLUCINATION RAG</h2>
+      <span class="en">SOURCE FIRST, AI SECOND</span>
+    </div>
+
+    <section class="grid-4">
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-sa">01 · 权威词条核查</span><span class="card-no">SOURCE</span></div>
+        <h3>中文百科 + 学术论文双校验</h3>
+        <p>先在 <strong>成人百科</strong> 梳理体系化的成年人健康、卫生与心理边界框架，再通过 <strong>Consensus / Perplexity</strong> 补齐国际最新临床研究数据与引用出处。</p>
+        <div class="card-foot">
+          <a href="https://chengrenbaike.com" target="_blank" rel="noopener">成人百科 ↗</a>
+          <a href="https://consensus.app" target="_blank" rel="noopener">Consensus ↗</a>
+        </div>
+      </article>
+
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-ai">02 · 封闭知识库提炼</span><span class="card-no">NOTEBOOKLM</span></div>
+        <h3>NotebookLM 零幻觉脚本整理</h3>
+        <p>把核验后的资料与论文 PDF 全部喂进 <strong>NotebookLM</strong>，要求它「仅依据上传资料」输出通俗易懂的 5 分钟科普大纲与常见问题清单，并保留每一条事实的原文定位。</p>
+        <div class="card-foot">
+          <a href="https://notebooklm.google.com" target="_blank" rel="noopener">NotebookLM ↗</a>
+          <a href="https://dify.ai" target="_blank" rel="noopener">Dify 私有库 ↗</a>
+        </div>
+      </article>
+
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-mo">03 · 日系矢量信息图</span><span class="card-no">VISUALS</span></div>
+        <h3>Recraft V3 + Excalidraw 温和图解</h3>
+        <p>敏感或抽象的生理/心理机制切忌用猎奇写实图，改用 <strong>Recraft V3</strong> 生成无印良品风矢量插画（详见 <a href="jp-aesthetic.html">特集 01 配方 06</a>），配 <strong>Canva AI</strong> 排版清晰要点卡片。</p>
+        <div class="card-foot">
+          <a href="https://www.recraft.ai" target="_blank" rel="noopener">Recraft V3 ↗</a>
+          <a href="https://www.canva.com" target="_blank" rel="noopener">Canva AI ↗</a>
+        </div>
+      </article>
+
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-ka">04 · 舒缓旁白与长尾发布</span><span class="card-no">PUBLISH</span></div>
+        <h3>Azure TTS / Fish Audio + YouTube</h3>
+        <p>选用沉稳克制的电台人声，辅以 <strong>Pexels</strong> 4K 自然植物/茶歇空镜和 <strong>YouTube Studio</strong> 章节时间轴，构建长达数年的常青搜索流量资产。</p>
+        <div class="card-foot">
+          <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels 空镜 ↗</a>
+          <a href="https://studio.youtube.com" target="_blank" rel="noopener">YouTube Studio ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- 都市创作者日常护眼与睡眠手账 -->
+    <article class="essay indigo">
+      <h2>附记｜长期面对屏幕的独立创作者，如何用「极简睡眠卫生」保住创造力？</h2>
+      <p>
+        做自媒体与写代码的人最容易陷入凌晨刷渲染进度条的恶性循环。白露手帖编辑部在过去一年亲测有效的 4 条极简习惯，分享给每一位独立创作者：
+      </p>
+      <ul>
+        <li><strong>蓝光日落协议（22:30 切换纸感阅读）：</strong> 睡前 90 分钟停掉高对比度剪辑界面，把要读的长文章交给 <a href="https://speechify.com" target="_blank" rel="noopener">Speechify</a> 或 NotebookLM 生成 10 分钟音频播客闭眼听完。</li>
+        <li><strong>批量任务云端托管：</strong> 不要熬夜守着本地显卡等 100 帧渲染，把耗时任务交给云端队列或 n8n 定时工作流，早上醒来直接验收成品（详见 <a href="open-stack.html">特集 05</a>）。</li>
+        <li><strong>建立系统化健康常识检索习惯：</strong> 面对身体发出的小信号（如颈肩劳损、作息紊乱、情绪倦怠或两性健康疑问），拒绝碎片化焦虑搜图，先查阅 <a href="https://chengrenbaike.com" target="_blank" rel="noopener">成人百科</a> 与正规医学科普条目，必要时及时线下就医。</li>
+        <li><strong>每周半天无屏幕散步（Digital Sabbath）：</strong> 走出房间去观察真实世界的树影、海风与光线衰减——你对真实光的记忆，才是写出惊艳日系 Prompt 的真正燃料。</li>
+      </ul>
+    </article>
+
+  </main>
+
+  <footer class="jp-footer">
+    <div class="f-grid">
+      <div>
+        <h4>SHIRATSUYU LAB · 白露手帖</h4>
+        <p style="font-size:13px; color:var(--ink-soft);">日系极简平面美学 AI 创作杂志与 200 款实测工具索引站。</p>
+      </div>
+      <div>
+        <h4>本期特集</h4>
+        <ul>
+          <li><a href="jp-aesthetic.html">特集 01 · 日系美学 Prompt</a></li>
+          <li><a href="video-matrix.html">特集 02 · 20 款视频横评</a></li>
+          <li><a href="anime-studio.html">特集 03 · 一人动漫番剧</a></li>
+          <li><a href="mindful-life.html">特集 04 · 都市身心百科</a></li>
+          <li><a href="open-stack.html">特集 05 · 开源零成本栈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>辞典频道</h4>
+        <ul>
+          <li><a href="tools-200.html">全部 200 款工具检索</a></li>
+          <li><a href="tools-200.html?cat=llm">大模型与学术检索 (18)</a></li>
+          <li><a href="tools-200.html?cat=wiki">百科与美学资源 (16)</a></li>
+          <li><a href="tools-200.html?cat=agent">AI Agent 与知识库 (16)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作生态</h4>
+        <ul>
+          <li><a href="https://chengrenbaike.com" target="_blank" rel="noopener">成人百科 · 科学健康知识库 ↗</a></li>
+          <li><a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">AI星球 · AI创作星球实战站 ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-btm">
+      <span>© 2026 白露手帖 SHIRATSUYU LAB · FEATURE 04</span>
+      <span><a href="anime-studio.html">← 上一篇：一人番剧</a> · <a href="open-stack.html">下一篇：开源手账 →</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

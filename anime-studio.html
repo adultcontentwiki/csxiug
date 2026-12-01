@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>特集 03｜一人日系动漫番剧与声优配乐工坊 — 白露手帖</title>
+  <meta name="description" content="一个人如何用 AI 做出画风统一、声音动人、自带 City Pop 主题曲的日系番剧短片？详解 Niji 6 双锁人设、Vidu 2.0 多主体同框、LivePortrait 表情驱动、GPT-SoVITS 声优克隆与 Suno V4 配乐全流程。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700;900&family=Noto+Serif+SC:wght@700;900&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="jp-issue-bar">
+    <div class="jp-issue-inner">
+      <span>SHIRATSUYU LAB · <span class="jp-accent">FEATURE 03</span> · 一人日系动漫番剧工坊</span>
+      <span>NIJI 6 / VIDU 2.0 / LIVEPORTRAIT / GPT-SOVITS / SUNO V4</span>
+    </div>
+  </div>
+
+  <header class="jp-nav">
+    <div class="jp-nav-inner">
+      <a class="jp-brand" href="index.html">
+        <strong>白露手帖</strong>
+        <small>SHIRATSUYU LAB</small>
+      </a>
+      <nav class="jp-menu" aria-label="主导航">
+        <a href="index.html">卷首</a>
+        <a href="jp-aesthetic.html">日系美学</a>
+        <a href="video-matrix.html">视频矩阵</a>
+        <a href="anime-studio.html" class="active">一人番剧</a>
+        <a href="mindful-life.html">身心百科</a>
+        <a href="open-stack.html">开源手账</a>
+        <a href="tools-200.html" class="menu-200">200 工具辞典 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="jp-wrap">
+
+    <section class="sub-head">
+      <div>
+        <div class="crumb">SHIRATSUYU LAB / FEATURE 03 · ONE-PERSON ANIME STUDIO</div>
+        <h1>一人日系动漫番剧与声优配乐工坊</h1>
+        <p>过去制作一集 3 分钟的原创日系动画需要分镜师、原画、上色、动捕、声优与作曲六组人马。如今借助「角色锁定 + 多主体参考生视频 + 5 秒语音克隆 + AI 原创编曲」，独立创作者在一个周末就能跑通从人设稿到带主题曲成片的完整番剧管线。</p>
+      </div>
+      <div class="btn-row">
+        <a href="tools-200.html?cat=audio" class="btn btn-aizome">查看 16 款语音工具 →</a>
+        <a href="tools-200.html?cat=music" class="btn btn-sakura">查看 14 款音乐引擎</a>
+      </div>
+    </section>
+
+    <!-- 五步一人番剧管线 -->
+    <div class="sec-bar">
+      <h2>五步一人番剧流水线 · 5-STAGE PIPELINE</h2>
+      <span class="en">CHARACTER TO FINAL BROADCAST</span>
+    </div>
+
+    <section class="grid-3">
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-sa">STEP 01 · 双锁人设</span><span class="card-no">CONSISTENCY</span></div>
+        <h3>Niji 6 双锁（--cref + --sref）</h3>
+        <p>先产出纯白底角色三视图，复制图片链接用于 <code>--cref</code> 锁定五官与服装，再挑一张京阿尼或复古赛璐璐参考图用 <code>--sref</code> 锁定全集线稿粗细与上色质感。</p>
+        <div class="card-foot">
+          <a href="https://www.midjourney.com" target="_blank" rel="noopener">Midjourney ↗</a>
+          <a href="https://www.seaart.ai" target="_blank" rel="noopener">SeaArt 平替 ↗</a>
+        </div>
+      </article>
+
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-ka">STEP 02 · 多主体动态</span><span class="card-no">ANIMATION</span></div>
+        <h3>Vidu 2.0 &amp; PixVerse V3 动起来</h3>
+        <p>单人远景交由 PixVerse V3 批量渲染，一旦出现「男主与女主在天台对话」的双人对手戏，直接使用 <strong>Vidu 2.0 多主体参考图</strong> 功能，将两张人设图 + 一张背景图同时喂入，动作自然且不串脸。</p>
+        <div class="card-foot">
+          <a href="https://www.vidu.cn" target="_blank" rel="noopener">Vidu 2.0 ↗</a>
+          <a href="https://pixverse.ai" target="_blank" rel="noopener">PixVerse V3 ↗</a>
+        </div>
+      </article>
+
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-mo">STEP 03 · 微表情与口型</span><span class="card-no">LIP-SYNC</span></div>
+        <h3>LivePortrait + VTube Studio</h3>
+        <p>需要角色长时间独白或细腻眨眼时，开源的 <strong>LivePortrait</strong> 可以用你自己的手机前置摄像头实时驱动二次元角色表情；直播或虚拟博主则可直连 VTube Studio。</p>
+        <div class="card-foot">
+          <a href="https://github.com/KwaiVGI/LivePortrait" target="_blank" rel="noopener">LivePortrait ↗</a>
+          <a href="https://denchisoft.com" target="_blank" rel="noopener">VTube Studio ↗</a>
+        </div>
+      </article>
+
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-ai">STEP 04 · 专属声优配音</span><span class="card-no">VOICE ACTING</span></div>
+        <h3>Fish Audio / ElevenLabs / GPT-SoVITS</h3>
+        <p>中文二次元与温柔旁白首选 <strong>Fish Audio</strong>（呼吸感与停顿极佳）；日语/英语出海番剧首选 <strong>ElevenLabs</strong>；想完全本地免费打造专属声库，用 5 秒干声跑开源 <strong>GPT-SoVITS</strong>。</p>
+        <div class="card-foot">
+          <a href="https://fish.audio" target="_blank" rel="noopener">Fish Audio ↗</a>
+          <a href="https://github.com/RVC-Boss/GPT-SoVITS" target="_blank" rel="noopener">GPT-SoVITS ↗</a>
+        </div>
+      </article>
+
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-sd">STEP 05 · 原创 OP/ED 配乐</span><span class="card-no">SOUNDTRACK</span></div>
+        <h3>Suno V4 &amp; Udio 定制日系原声带</h3>
+        <p>用 Suno V4 生成 80 年代东京 City Pop 片头曲或久石让式钢琴弦乐插曲，搭配 ElevenLabs Sound Effects 生成电车铃声、蝉鸣与雨滴拟音，版权干净不担心平台下架。</p>
+        <div class="card-foot">
+          <a href="https://suno.com" target="_blank" rel="noopener">Suno V4 ↗</a>
+          <a href="https://www.udio.com" target="_blank" rel="noopener">Udio ↗</a>
+        </div>
+      </article>
+
+      <article class="jp-card">
+        <div class="card-meta"><span class="tag t-sa">STEP 06 · 深度实战延伸</span><span class="card-no">PARTNER GUIDE</span></div>
+        <h3>结合 AI星球 漫剧与锁脸专题</h3>
+        <p>如果想进一步研究「50 集连续 AI 漫剧脚本结构」「ComfyUI IP-Adapter 工业级锁脸节点」与 B 站/YouTube 变现路线，强烈建议搭配阅读合作站 <strong>AI星球</strong> 的完整实战教程。</p>
+        <div class="card-foot">
+          <a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener" style="color:var(--sakura);">访问 AI星球 实战站 ↗</a>
+          <a href="https://member.bilibili.com" target="_blank" rel="noopener">B站创作中心 ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Suno V4 日系番剧配乐 Prompt 盒 -->
+    <article class="essay accent">
+      <h2>Suno V4 / Udio 日系番剧配乐实测风格词（可直接复制）</h2>
+      <p>写日系配乐提示词时，把<strong>年代 + 乐器编制 + BPM 节奏 + 情绪氛围</strong>说清楚，避免只写笼统的 "anime music"：</p>
+
+      <h3>1. 1980s 东京夏夜 City Pop 片头曲（OP）</h3>
+      <div class="prompt-box"><button class="cp-btn" type="button">复制</button>1980s Japanese City Pop, glossy Rhodes electric piano, funky slap bassline, crisp brass section, breezy summer night Tokyo highway vibe, nostalgic clear female Japanese vocals, 114 BPM, warm analog vinyl mastering</div>
+
+      <h3>2. 治愈系日常番 · 午后钢琴与原声吉他插曲（BGM / Instrumental）</h3>
+      <div class="prompt-box"><button class="cp-btn" type="button">复制</button>Gentle Japanese slice-of-life anime soundtrack, solo felt piano, delicate acoustic fingerstyle guitar, soft string quartet swell, peaceful Kamakura coastal breeze, warm nostalgic melancholic yet hopeful, instrumental only, 78 BPM</div>
+
+      <h3>3. 深夜独白与雨夜书桌 Lo-Fi Hip-Hop（ED）</h3>
+      <div class="prompt-box"><button class="cp-btn" type="button">复制</button>Japanese lo-fi chillhop beats, soft vinyl crackle, distant gentle summer rain texture, mellow jazz guitar chords, muted boom-bap drums, calm late night study mood in Kyoto, instrumental, 72 BPM</div>
+    </article>
+
+    <!-- 声优与音乐核心工具速查表 -->
+    <div class="sec-bar">
+      <h2>番剧必备：声音、音乐与动捕核心工具表</h2>
+      <span class="en">AUDIO &amp; MUSIC HIGHLIGHTS</span>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>环节</th>
+            <th>工具名称</th>
+            <th>免费 / 开源</th>
+            <th>实战点评</th>
+            <th>直达链接</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>情感配音</strong></td>
+            <td><strong>ElevenLabs</strong></td>
+            <td><span class="tag t-mo">有免费额度</span></td>
+            <td>29 语种含日语极其自然，内置文本生成拟音 SFX（脚步声、海浪声）。</td>
+            <td><a href="https://elevenlabs.io" target="_blank" rel="noopener">官网直达 ↗</a></td>
+          </tr>
+          <tr>
+            <td><strong>中文声优</strong></td>
+            <td><strong>Fish Audio</strong></td>
+            <td><span class="tag t-mo">有免费额度</span></td>
+            <td>中文停顿与轻语极富二次元剧情感，无需调复杂参数即可出彩。</td>
+            <td><a href="https://fish.audio" target="_blank" rel="noopener">官网直达 ↗</a></td>
+          </tr>
+          <tr>
+            <td><strong>开源声音克隆</strong></td>
+            <td><strong>GPT-SoVITS</strong></td>
+            <td><span class="tag t-mo">开源免费</span></td>
+            <td>5 秒参考音频即可克隆专属声优，支持中日英跨语种零成本本地配音。</td>
+            <td><a href="https://github.com/RVC-Boss/GPT-SoVITS" target="_blank" rel="noopener">GitHub ↗</a></td>
+          </tr>
+          <tr>
+            <td><strong>日系剧本翻译</strong></td>
+            <td><strong>DeepL</strong></td>
+            <td><span class="tag t-mo">免费可用</span></td>
+            <td>将中文台词润色为地道自然的日语动漫口语，避免生硬机翻腔。</td>
+            <td><a href="https://www.deepl.com" target="_blank" rel="noopener">官网直达 ↗</a></td>
+          </tr>
+          <tr>
+            <td><strong>伴奏音轨分离</strong></td>
+            <td><strong>LALAL.AI</strong></td>
+            <td><span class="tag t-mo">免费试听</span></td>
+            <td>精准提取人声、钢琴与鼓点分轨，方便二次混音和音量避让。</td>
+            <td><a href="https://www.lalal.ai" target="_blank" rel="noopener">官网直达 ↗</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <footer class="jp-footer">
+    <div class="f-grid">
+      <div>
+        <h4>SHIRATSUYU LAB · 白露手帖</h4>
+        <p style="font-size:13px; color:var(--ink-soft);">日系极简平面美学 AI 创作杂志与 200 款实测工具索引站。</p>
+      </div>
+      <div>
+        <h4>本期特集</h4>
+        <ul>
+          <li><a href="jp-aesthetic.html">特集 01 · 日系美学 Prompt</a></li>
+          <li><a href="video-matrix.html">特集 02 · 20 款视频横评</a></li>
+          <li><a href="anime-studio.html">特集 03 · 一人动漫番剧</a></li>
+          <li><a href="mindful-life.html">特集 04 · 都市身心百科</a></li>
+          <li><a href="open-stack.html">特集 05 · 开源零成本栈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>辞典频道</h4>
+        <ul>
+          <li><a href="tools-200.html">200 工具总辞典</a></li>
+          <li><a href="tools-200.html?cat=audio">AI 语音与配音 (16)</a></li>
+          <li><a href="tools-200.html?cat=music">AI 音乐与音效 (14)</a></li>
+          <li><a href="tools-200.html?cat=avatar">数字人与动捕 (14)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作生态</h4>
+        <ul>
+          <li><a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">AI星球 · AI创作星球实战站 ↗</a></li>
+          <li><a href="https://chengrenbaike.com" target="_blank" rel="noopener">成人百科 · 理性健康知识库 ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-btm">
+      <span>© 2026 白露手帖 SHIRATSUYU LAB · FEATURE 03</span>
+      <span><a href="video-matrix.html">← 上一篇：视频矩阵</a> · <a href="mindful-life.html">下一篇：身心百科 →</a></span>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.cp-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var box = btn.parentElement;
+        var text = box.textContent.replace(/^复制|^已复制 ✓/, '').trim();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(function () {});
+        }
+        btn.textContent = '已复制 ✓';
+        setTimeout(function () { btn.textContent = '复制'; }, 1800);
+      });
+    });
+  </script>
+</body>
+</html>
